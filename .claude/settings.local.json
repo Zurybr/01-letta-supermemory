@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(winget install:*)",
+      "Bash(gh:*)",
+      "Bash(export:*)",
+      "Bash(git init:*)"
+    ]
+  }
+}
